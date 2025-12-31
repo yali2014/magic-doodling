@@ -1,0 +1,8 @@
+{
+  "name": "Magic Doodle World",
+  "description": "A playful, creative drawing app for kids that uses AI to transform simple doodles into magical, high-quality illustrations in various fun styles.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
